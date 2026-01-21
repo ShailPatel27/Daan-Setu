@@ -1,0 +1,7 @@
+{
+    "java.project.sourcePaths": [
+        ".dart_tool"
+    ],
+    "java.configuration.updateBuildConfiguration": "interactive",
+    "java.compile.nullAnalysis.mode": "automatic"
+}

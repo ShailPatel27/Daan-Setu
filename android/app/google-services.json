@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "285159849872",
+    "project_id": "daan-setu-7bf34",
+    "storage_bucket": "daan-setu-7bf34.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:285159849872:android:a1f7048761a5a138983d15",
+        "android_client_info": {
+          "package_name": "com.example.daansetu"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC96Ry25EZXHNztmDovfxZYqWC3CdyO8YM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

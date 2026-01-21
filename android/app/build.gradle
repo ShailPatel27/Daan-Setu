@@ -1,0 +1,54 @@
+plugins {
+    id "com.android.application"
+    id "kotlin-android"
+    // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
+    id "dev.flutter.flutter-gradle-plugin"
+
+    // ✅ Firebase Google Services plugin
+    id "com.google.gms.google-services"
+}
+
+android {
+    namespace = "com.example.daansetu"
+    compileSdk = 34
+    ndkVersion = flutter.ndkVersion
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_1_8
+        targetCompatibility = JavaVersion.VERSION_1_8
+    }
+
+    kotlinOptions {
+    jvmTarget = "1.8"
+    }
+
+    defaultConfig {
+        applicationId "com.example.daansetu"
+        minSdkVersion project.hasProperty('MIN_SDK_VERSION') ? project.MIN_SDK_VERSION.toInteger() : 23
+        targetSdkVersion 34
+        versionCode flutter.versionCode
+        versionName flutter.versionName
+    }
+
+
+
+    buildTypes {
+        release {
+            signingConfig = signingConfigs.debug
+        }
+    }
+}
+
+flutter {
+    source = "../.."
+}
+
+dependencies {
+    // ✅ Firebase BoM
+    implementation platform('com.google.firebase:firebase-bom:33.13.0')
+
+    // ✅ Add only the Firebase services you need:
+    implementation 'com.google.firebase:firebase-analytics'
+    implementation 'com.google.firebase:firebase-auth'
+    implementation 'com.google.firebase:firebase-firestore'
+}
